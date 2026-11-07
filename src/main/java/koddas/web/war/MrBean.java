@@ -1,4 +1,4 @@
-package koddas.web.war;
+package koddas.web.war;             //ok
 
 import java.io.Serializable;
 
